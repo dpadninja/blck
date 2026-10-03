@@ -1,7 +1,7 @@
 <h2 align="center">
   <img height="120" src="logo.svg" />
   <br>
-    turns off the screen on the TV and keeps the sound playing
+    turns off the screen, keeps the sound playing
 </h2>
 
 <img src="screenshot.png" />
