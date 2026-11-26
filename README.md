@@ -45,6 +45,7 @@ No internet permission. No data collection. No tracking.
 - [OLED Black Screen](https://apps.apple.com/us/app/oled-black-screen/id6743547581) - tvOS
 - [FakeStandBy](https://github.com/JonasBernard/FakeStandby) - Android
 - [Extinguish](https://github.com/Moderpach/Extinguish) - Android
+- [nightd](https://github.com/sudoxreboot/nightd) - Android TV(actually almost the same app with different features)
 
 ## License
 MIT
